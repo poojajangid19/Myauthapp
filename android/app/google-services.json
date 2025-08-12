@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "143903389655",
+    "project_id": "calm-61a10",
+    "storage_bucket": "calm-61a10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143903389655:android:dcbb018f3e491304763d92",
+        "android_client_info": {
+          "package_name": "com.anonymous.Calm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "143903389655-bt8c2bqchfiqk4bccr1rb8eqd3b89fqo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anonymous.Calm",
+            "certificate_hash": "fbba9cbf2bff313486b02847fe3891993ff3b66e"
+          }
+        },
+        {
+          "client_id": "143903389655-d883e718emq5tbenofgslpbo7gjmhefs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANx2YM-oxq3iQfksWX4aK3Q7XD2PIL8hY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "143903389655-d883e718emq5tbenofgslpbo7gjmhefs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
